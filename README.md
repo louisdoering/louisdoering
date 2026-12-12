@@ -1,83 +1,94 @@
- <div align="center">
+&#x20;\<div align="center">
 
 # LOUIS DÖRING
 
-### Exploring technology. Building what matters.
+### I build things that make a difference.
 
-Artificial Intelligence · Software Development · Open Source
+Exploring the intersection of AI, software, and product development.
 
-<br>
+\<br/>
 
-*Turning ideas into practical digital experiences.*
+[GitHub](https://github.com/louisdoering) · Germany
 
-<br>
-
-[![Germany](https://img.shields.io/badge/BASED_IN-GERMANY-30363d?style=flat-square)](https://github.com/louisdoering)
-[![Focus](https://img.shields.io/badge/FOCUS-TECHNOLOGY-30363d?style=flat-square)](https://github.com/louisdoering)
-[![Learning](https://img.shields.io/badge/MINDSET-ALWAYS_LEARNING-30363d?style=flat-square)](https://github.com/louisdoering)
-
-</div>
+\</div>
 
 ---
 
-## 01 / ABOUT
+## The mindset
 
-I'm interested in the possibilities of modern technology and how software can make everyday life easier.
+Technology is moving fast. I find it fascinating how a single idea can become a working product through curiosity, experimentation, and the right tools.
 
-I enjoy exploring emerging technologies, experimenting with new ideas, and turning concepts into functional digital products.
+I'm interested in building things that are not just technically interesting, but genuinely useful.
 
-AI-assisted development has become an important part of how I approach software creation. It allows me to experiment, learn, prototype, and bring ideas to life in new ways.
+I believe great software should solve real problems, feel intuitive, and be accessible to more people.
 
-I'm constantly learning, questioning existing approaches, and looking for better ways to build things.
+## What drives me
 
-## 02 / AREAS OF INTEREST
+\<table>
+\<tr>
+\<td width="50%" valign="top">
 
-| Area | Focus |
-|---|---|
-| Artificial Intelligence | AI applications and intelligent workflows |
-| Software Development | Building useful digital products |
-| Open Source | Learning, sharing and collaborating |
-| Automation | Simplifying repetitive processes |
-| Technology | Exploring emerging tools and ideas |
-| Design & UX | Creating intuitive digital experiences |
+**01 — BUILD**
 
-## 03 / TECHNOLOGY & TOOLS
+Turning ideas into working products. Exploring software development and creating practical digital solutions.
 
-**Languages & Development**
+\</td>
+\<td width="50%" valign="top">
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![Rust](https://img.shields.io/badge/Rust-000000?style=flat-square&logo=rust&logoColor=white)
-![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+**02 — EXPLORE**
 
-**AI & Development Workflow**
+Understanding emerging technologies, AI, and new possibilities for how we work and build.
 
-![Claude](https://img.shields.io/badge/Claude_Code-D97757?style=flat-square&logo=claude&logoColor=white)
-![ChatGPT](https://img.shields.io/badge/ChatGPT-412991?style=flat-square&logo=openai&logoColor=white)
-![MCP](https://img.shields.io/badge/Model_Context_Protocol-555555?style=flat-square)
+\</td> \</tr> \<tr> \<td width="50%" valign="top">
 
-*Currently exploring and expanding my knowledge across these technologies.*
+**03 — IMPROVE**
 
-## 04 / WHAT I WANT TO BUILD
+Questioning existing approaches, learning continuously, and finding better ways to solve problems.
 
-My long-term goal is to develop software that solves real-world problems and makes useful technology accessible to more people.
+\</td>
+\<td width="50%" valign="top">
 
-I'm particularly interested in:
+**04 — SHARE**
 
-- Creating practical open-source projects.
-- Developing affordable digital products.
-- Building applications with a clear purpose.
-- Exploring new possibilities through AI and automation.
+Believing in open source, collaboration, and making useful technology accessible.
 
-I value functionality, thoughtful design, usability, and solutions that provide genuine value.
+\</td>
+\</tr>
+\</table>
+
+## Technology
+
+**Development**
+
+Python · Rust · Visual Studio Code
+
+**AI & Workflow**
+
+Claude Code · ChatGPT · Model Context Protocol
+
+**Areas of exploration**
+
+Artificial Intelligence · Automation · SaaS · Open Source · Product Development
+
+## The direction
+
+I'm working toward building independent digital products that solve everyday problems.
+
+My long-term focus:
+
+- Useful software with a clear purpose.
+- Affordable products without unnecessary complexity.
+- Open-source projects that others can learn from and contribute to.
+- Thoughtful interfaces and excellent user experiences.
+
+## Currently
+
+Learning, experimenting, and turning ideas into real projects.
 
 ---
 
-<div align="center">
+\<div align="center">
 
-### ALWAYS CURIOUS. ALWAYS LEARNING. ALWAYS BUILDING.
+**CURIOUS BY NATURE. BUILT THROUGH EXPERIMENTATION.**
 
-<br>
-
-[GitHub](https://github.com/louisdoering)
-
-</div>
+\</div>
