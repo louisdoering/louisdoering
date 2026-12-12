@@ -3,8 +3,6 @@
 **I build things that make a difference.**
 Exploring the intersection of AI, software, and product development.
 
-Germany · [GitHub](https://github.com/louisdoering)
-
 ---
 
 ## About
@@ -41,10 +39,10 @@ I want to build software that is not just technically interesting, but genuinely
 
 I'm working toward independent digital products that solve everyday problems.
 
-- [ ] Useful software with a clear purpose
-- [ ] Affordable products without unnecessary complexity
-- [ ] Open-source projects others can learn from and contribute to
-- [ ] Thoughtful interfaces and excellent user experiences
+- Useful software with a clear purpose
+- Affordable products without unnecessary complexity
+- Open-source projects others can learn from and contribute to
+- Thoughtful interfaces and excellent user experiences
 
 ---
 
